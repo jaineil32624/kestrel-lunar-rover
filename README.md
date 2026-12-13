@@ -2,6 +2,8 @@
 
 An editable student-project concept for short-haul lunar logistics in the NASA Moon Base Challenge Surface Mobility category.
 
+[Explore the interactive Kestrel R2 website](https://jaineil32624.github.io/kestrel-lunar-rover/)
+
 ![Assembled rover](outputs/Kestrel-R2/Kestrel-R2-assembled.png)
 
 - [Open the Blender 5.3 model](outputs/Kestrel-R2/Kestrel-R2.blend)
