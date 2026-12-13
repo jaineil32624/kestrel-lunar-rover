@@ -1,0 +1,4 @@
+*.pdf binary
+*.png binary
+*.blend binary
+*.step -text
